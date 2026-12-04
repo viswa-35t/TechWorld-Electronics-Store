@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#f8fafc"/>
+  <rect x="135" y="75" width="130" height="110" rx="16" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="172" cy="112" r="12" fill="#94a3b8"/>
+  <path d="M148 168 L188 128 L215 152 L232 136 L252 168 Z" fill="#94a3b8"/>
+  <text x="200" y="218" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#475569">TechWorld Product</text>
+  <text x="200" y="238" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#94a3b8">Image unavailable</text>
+</svg>
